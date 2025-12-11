@@ -1,0 +1,104 @@
+body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: bold;
+            color: #2C5F8D;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #5A9BD5;
+        }
+
+        h2 {
+            color: #2C5F8D;
+            font-size: 20px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 4px solid #5A9BD5;
+        }
+
+        h2#proximos-eventos {
+            background-color: #FFF9E6;
+            padding: 12px;
+            padding-left: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #FFB84D;
+        }
+
+        p {
+            color: #333;
+            margin: 10px 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 12px 0;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            border-left: 3px solid #5A9BD5;
+        }
+
+        .outdoor {
+            background-color: #E8F5F7;
+            border-left: 3px solid #4ECDC4;
+        }
+
+        .section {
+            background-color: #f9fafb;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e1e8ed;
+            margin-top: 15px;
+        }
+
+        .section p {
+            margin: 8px 0;
+        }
+
+        .section span {
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .section span:hover {
+            color: #5A9BD5;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e1e8ed;
+            margin: 30px 0 20px 0;
+        }
+
+        .footer {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .date {
+            font-weight: bold;
+            color: #E74C3C;
+        }
